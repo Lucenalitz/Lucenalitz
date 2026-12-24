@@ -15,7 +15,7 @@ I'm a Systems Development Technician, graduated from ETEC Vasco Antônio Venchia
 ## Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,cs,cpp,js,php,html,css,bootstrap,dotnet,mysql,flask,arduino,git,github,figma,obsidian,vscode,visualstudio,windows,linux&perline=10" alt="Technologies and development tools" />
+  <img src="https://skillicons.dev/icons?i=python,cs,cpp,js,java,php,html,css,bootstrap,dotnet,mysql,flask,arduino,git,github,obsidian,vscode,visualstudio,windows,linux&perline=10" alt="Technologies and development tools" />
 </p>
 
 <p align="center">
