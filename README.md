@@ -40,7 +40,7 @@ A collaborative final-year project (TCC) developed at ETEC Vasco Antônio Venchi
 
 **Technologies:** Python · Flask · SQLAlchemy · SQLite · JWT · pyHanko · ReportLab · Swagger/OpenAPI · HTML · CSS · JavaScript
 
-### [Leaf Market](https://github.com/Lucenalitz/leaf)
+### [Leaf Market](https://github.com/Lucenalitz/leaf-market)
 
 An academic team project developed for a Web Programming course: a web application for an organic market, featuring a product catalog, product details, user registration and login, a shopping cart, and an administrative area for managing products and employees. The project does not process real payments.
 
