@@ -30,6 +30,16 @@ I'm a Systems Development Technician, graduated from ETEC Vasco Antônio Venchia
 
 ## Featured Projects
 
+### [Estagify — Internship Management Platform](https://github.com/etecvav26-c02/portfolio-tcc)
+
+A collaborative final-year project (TCC) developed at ETEC Vasco Antônio Venchiarutti. Estagify is a web platform designed to digitize and centralize curricular internship management, connecting students, company supervisors, and educational institutions.
+
+**Key features:** Internship registration and approval workflows, progress reports, role-based access control, PDF generation, PAdES digital signatures, and QR-code document validation.
+
+**My contributions:** Backend and Frontend development, application structure, authentication and services, interface integration, configuration, and project documentation.
+
+**Technologies:** Python · Flask · SQLAlchemy · SQLite · JWT · pyHanko · ReportLab · Swagger/OpenAPI · HTML · CSS · JavaScript
+
 ### [Leaf Market](https://github.com/Lucenalitz/leaf)
 
 An academic team project developed for a Web Programming course: a web application for an organic market, featuring a product catalog, product details, user registration and login, a shopping cart, and an administrative area for managing products and employees. The project does not process real payments.
